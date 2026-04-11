@@ -31,7 +31,7 @@ Output: [3, 9, 1, 4]
 - SGD optimizer, learning rate = 0.01
 - One-hot encoding for all inputs
 - Vocabulary size: 10 (digits 0–9)
-- Fixed sequence length: 4
+- Fixed sequence length: 5
 
 ---
 
@@ -39,16 +39,10 @@ Output: [3, 9, 1, 4]
 
 | Metric | Value |
 |---|---|
-| Training Samples | 200 |
+| Training Samples | 1000 |
 | Test Accuracy | 10/10 (100%) |
 | Final Avg Loss | 0.0002 |
-| Epochs | 3,000 |
-
-### Loss Curve
-![Loss Curve](loss_curve.png)
-
-### Hidden-State Heatmap
-![Heatmap](hidden_state_heatmap.png)
+| Epochs | 1,000 |
 
 ---
 
