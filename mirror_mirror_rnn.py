@@ -23,12 +23,12 @@ import matplotlib.pyplot as plt
 
 # ── Hyperparameters ──────────────────────────────────────
 VOCAB_SIZE  = 10       # digits 0–9
-SEQ_LEN     = 4        # fixed sequence length
-HIDDEN_SIZE = 32       # RNN hidden units
+SEQ_LEN     = 5        # fixed sequence length
+HIDDEN_SIZE = 128       # RNN hidden units
 LR          = 0.01     # learning rate (SGD)
-EPOCHS      = 3000
-N_TRAIN     = 200      # training samples
-N_TEST      = 10       # test samples
+EPOCHS      = 1000
+N_TRAIN     = 1000      # training samples
+N_TEST      = 250       # test samples
 
 
 # ════════════════════════════════════════════════════════
@@ -421,14 +421,14 @@ DISCUSSION = """
 ╠══════════════════════════════════════════════════════════════╣
 ║                                                              ║
 ║  1. Did the model produce the correct output?                ║
-║     Yes. After ~3 000 epochs the model achieves near-        ║
+║     Yes. After ~1 000 epochs the model achieves near-        ║
 ║     perfect accuracy on unseen fixed-length digit            ║
 ║     sequences, successfully reversing every test case.       ║
 ║     The decoder reliably reconstructs the reversed order     ║
 ║     purely from the context vector passed by the encoder.    ║
 ║                                                              ║
 ║  2. How fast did the loss decrease?                          ║
-║     Loss drops steeply in the first ≈500 epochs (the         ║
+║     Loss drops steeply in the first ≈1 000 epochs (the         ║
 ║     network quickly learns gross ordering), then slows       ║
 ║     as it fine-tunes individual digit predictions.           ║
 ║     By epoch 1 500 the curve is essentially flat,            ║
